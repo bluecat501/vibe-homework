@@ -1,0 +1,8 @@
+# 排除含版權／浮水印之參考原圖，避免上傳至公開 GitHub Repo
+blue.jpg
+gold.jpg
+
+# 作業系統與編輯器暫存檔
+.DS_Store
+Thumbs.db
+desktop.ini
